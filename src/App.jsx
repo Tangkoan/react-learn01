@@ -4,6 +4,7 @@ import HomePage from './page/home/HomePage';
 import AboutPage from './page/about/AboutPage';
 import LoginPage from './page/auth/LoginPage';
 import RegisterPage from './page/auth/RegisterPage';
+import NotFoundPage from './page/notfound/404';
 
 function App() {
 
@@ -14,6 +15,8 @@ function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/home" element={<HomePage />} />
         <Route path="/register" element={<RegisterPage />} />
+
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </BrowserRouter>
   )
